@@ -1,0 +1,14 @@
+# Godot importo talpykla (regeneruojama automatiškai)
+.godot/
+
+# Serveris turi savo atskirą repozitoriją (github.com/PS23Stomas/Tomo-zaidimai)
+# ir Render iš jos diegia — čia jo netraukiam
+serveris/
+
+# Sukompiliuoti buildai
+*.apk
+*.aab
+
+# Sistemos
+Thumbs.db
+.DS_Store

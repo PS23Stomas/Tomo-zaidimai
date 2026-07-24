@@ -1,0 +1,38 @@
+﻿; Engine configuration file.
+; Godot 4 projektas — dėlionės žaidimas Android telefonams.
+
+config_version=5
+
+[application]
+
+config/name="Dėlionė"
+run/main_scene="res://scenes/prisijungimas.tscn"
+config/features=PackedStringArray("4.3")
+config/icon="res://icon.svg"
+
+[autoload]
+
+Global="*res://scripts/global.gd"
+T="*res://scripts/tekstai.gd"
+
+[display]
+
+window/size/viewport_width=720
+window/size/viewport_height=1280
+; Kompiuteryje 1280 px aukscio langas netelpa ekrane (darbinis plotas ~816 px),
+; todel realus langas sumazinamas; Android'e sie override'ai negalioja.
+window/size/window_width_override=405
+window/size/window_height_override=720
+window/handheld/orientation=1
+window/stretch/mode="canvas_items"
+window/stretch/aspect="keep"
+
+[input_devices]
+
+pointing/emulate_touch_from_mouse=true
+
+[rendering]
+
+renderer/rendering_method="mobile"
+environment/defaults/default_clear_color=Color(0.09, 0.1, 0.15, 1)
+textures/vram_compression/import_etc2_astc=true
